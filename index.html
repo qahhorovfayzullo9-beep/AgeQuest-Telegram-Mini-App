@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17152e">
+
+    <title>AgeQuest</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="logo">🧠</div>
+            <h1>AgeQuest</h1>
+            <p>Can you guess my age?</p>
+        </header>
+
+        <!-- BOSH SAHIFA -->
+        <main id="home">
+            <div class="hero">
+                <div class="hero-icon">🎮</div>
+
+                <h2>Yoshingizni topa olamizmi?</h2>
+
+                <p>
+                    Qiziqarli savollarga javob bering.
+                    Biz sizning yoshingizni taxmin qilishga harakat qilamiz!
+                </p>
+
+                <button class="main-btn" onclick="startGame()">
+                    O‘yinni boshlash 🚀
+                </button>
+            </div>
+        </main>
+
+        <!-- SAVOLLAR -->
+        <main id="quiz" class="hidden">
+
+            <div class="progress-info">
+                <span id="questionNumber">1 / 30</span>
+                <span>AGEQUEST 🧠</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <div class="question-card">
+
+                <div class="question-icon" id="questionIcon">
+                    🤔
+                </div>
+
+                <h2 id="question">Savol</h2>
+
+                <!-- SAVOL IZOHI -->
+                <p id="questionDescription" class="question-description"></p>
+
+                <div id="answers"></div>
+
+            </div>
+        </main>
+
+        <!-- NATIJA -->
+        <main id="result" class="hidden">
+
+            <div class="result-card">
+
+                <div class="result-icon">🎉</div>
+
+                <h2>Bizning taxminimiz!</h2>
+
+                <div class="age-number">
+                    <span id="ageResult">?</span>
+                    <small>YOSH</small>
+                </div>
+
+                <p id="resultText">
+                    Sizning yoshingizni taxmin qildik!
+                </p>
+
+                <button class="main-btn" onclick="restartGame()">
+                    🔄 Qayta topshirish
+                </button>
+
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>AGEQUEST © 2026</p>
+        </footer>
+
+    </div>
+
+    <!-- SAVOLLAR BAZASI -->
+    <script src="questions.js"></script>
+
+    <!-- O'YIN MANTIG'I -->
+    <script src="script.js"></script>
+
+</body>
+</html>

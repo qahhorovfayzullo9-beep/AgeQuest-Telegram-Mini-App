@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #17152e;
+    color: white;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 480px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 45px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #a78bfa;
+    margin: 8px 0;
+}
+
+header p {
+    color: #aaa6c5;
+    font-size: 14px;
+}
+
+.hero,
+.question-card,
+.result-card {
+    background: #252243;
+    border: 1px solid #39345e;
+    border-radius: 25px;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.hero-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 14px;
+}
+
+.hero p,
+.result-card p {
+    color: #c2bfd8;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #8257ee, #b15ce7);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.main-btn:active {
+    transform: scale(0.97);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* SAVOLLAR */
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    color: #bdb7df;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 9px;
+    background: #39345e;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #8257ee, #e879f9);
+    transition: width 0.3s;
+}
+
+.question-icon {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.question-card h2 {
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.answer-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 12px;
+    border: 1px solid #514979;
+    border-radius: 14px;
+    background: #302b52;
+    color: white;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.answer-btn:active {
+    background: #7654d8;
+}
+
+/* NATIJA EKRANI */
+
+.result-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px 22px;
+    background:
+        radial-gradient(circle at top, #40336f 0%, #252243 55%);
+    animation: resultAppear 0.6s ease;
+}
+
+@keyframes resultAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.result-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: iconBounce 1.5s infinite ease-in-out;
+}
+
+@keyframes iconBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.result-card h2 {
+    font-size: 25px;
+    color: #e9ddff;
+}
+
+.age-number {
+    margin: 25px auto;
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8257ee, #c05de8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 35px rgba(168, 85, 247, 0.35);
+}
+
+.age-number span {
+    font-size: 72px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.age-number small {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+    color: #f1eaff;
+}
+
+.result-card p {
+    font-size: 15px;
+    margin: 20px 0 25px;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+}
+
+.result-card .main-btn {
+    box-shadow: 0 5px 20px rgba(130, 87, 238, 0.25);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #77718e;
+    font-size: 12px;
+}
+
+@media (max-width: 360px) {
+    .app {
+        padding: 20px 12px;
+    }
+
+    .age-number {
+        width: 150px;
+        height: 150px;
+    }
+
+    .age-number span {
+        font-size: 60px;
+    }
+}
